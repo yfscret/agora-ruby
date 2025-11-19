@@ -5,6 +5,7 @@ require_relative "agora/errors"
 require_relative "agora/cloud_recording/client"
 require_relative "agora/dynamic_key"
 require_relative "agora/dynamic_key2"
+require_relative "agora/rtmp_converter/client"
 
 module Agora
   class << self
